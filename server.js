@@ -20,8 +20,8 @@ const app = express();
 app.use(express.json()); // parse JSON bodies
 app.use(
   cors({
-    origin: "http://localhost:5173", // frontend URL
-    methods: ["GET","POST","PUT","DELETE"],
+    origin: "https://track-mint-front-end.vercel.app/", // frontend URL
+    // methods: ["GET","POST","PUT","DELETE"],
     credentials: true,
   }),
 );
